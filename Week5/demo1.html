@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    body {
+      background-color: white; 
+    }
+
+    button{
+      font-size: 30px;
+    }
+    #modal {
+      z-index: 100;
+      position: absolute;
+      width: 60%;
+      height: 60%;
+      margin-left: auto;
+      margin-right: auto;
+      margin-top: 10%;
+      margin-bottom: 10%;
+
+      visibility: hidden;
+    }    
+</style>
+
+<script>
+  window.addEventListener("DOMContentLoaded", () =>{
+    const btn = document.querySelector("#myButton");
+    btn.addEventListener("click", () =>{
+      setModalVis = (true);
+    });
+  })
+
+  function setModalVis(isVisible){
+    if (isVisible){
+      modal.style.visibility = "visible";
+    }
+
+    else{
+      modal.style.visibility = "hidden";
+    }
+    // document.querySelector("#modal").style.visibility = isVisible ? "visible":"hidden";
+    // variable = (statement) ? true : false
+  }
+</script>
+</head>
+<body>
+  <button id="myButton">Show Modal</button>
+  <div id="modal">
+    <hi>Modal title</hi>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deserunt sit ex consequuntur sint cupiditate sunt tempora corporis animi alias hic, est aut dolores libero reprehenderit at esse sapiente! Voluptatum, eius?</p>
+    <button id="closeButton">Close Modal</button>
+  </div>
+
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia praesentium quidem aut. Perferendis est quae vitae natus nesciunt culpa, quis incidunt. Iusto ex a quam ad quibusdam, error veniam libero.</p>
+  <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Unde ea laborum excepturi temporibus harum, quos corrupti beatae reprehenderit facilis accusantium facere fugiat maxime assumenda fugit laudantium libero non iure labore.</p>
+</body>
+</html>

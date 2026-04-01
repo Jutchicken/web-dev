@@ -28,10 +28,12 @@
 </style>
 
 <script>
+  let modal;
   window.addEventListener("DOMContentLoaded", () =>{
+    modal = document.querySelector("#modal");
     const btn = document.querySelector("#myButton");
     btn.addEventListener("click", () =>{
-      setModalVis = (true);
+      setModalVis(true);
     });
   })
 
